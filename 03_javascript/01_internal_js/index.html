@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script type="text/javascript">
+      a = 10;
+      b = 20; // semicolon doesn't matter
+
+      document.write(a + b);
+      console.log(a + b);
+
+      var a; // variable hoisting
+      // declare anywhere
+
+      // largest of two
+      if (a > b) {
+        document.write("<br>A is greater: ", a);
+        console.log("A is greater:", a);
+      } else {
+        document.write("<br>B is greater: " + b);
+        console.log("B is greater: " + b);
+      }
+    </script>
+  </body>
+</html>

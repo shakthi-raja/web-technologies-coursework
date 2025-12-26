@@ -1,0 +1,53 @@
+h1:active {
+  color: blue;
+}
+
+p {
+  font-size: 20px;
+}
+
+p:hover {
+  font-size: 25px;
+  color: blue;
+}
+
+.div1 {
+  border: 1rem double red;
+  margin: 5rem;
+  position: relative;
+}
+
+.div1 p {
+  padding: 2rem;
+}
+
+.div2 {
+  border: 1rem double red;
+  margin: 0rem 10rem 0rem 0rem;
+  padding: 1rem;
+  position: absolute;
+}
+
+.div3 {
+  border: 1rem double red;
+  margin: 0rem 0rem 0rem 20rem;
+  padding: 1rem;
+  position: absolute;
+}
+
+.div4 {
+  border: 1rem double red;
+  margin: 5rem;
+  padding: 1rem;
+  position: fixed;
+  top: 40em;
+  left: 30em;
+}
+
+.div5 {
+  border: 1rem double red;
+  margin: 15rem;
+  padding: 1rem;
+  position: sticky;
+  top: 2em;
+}

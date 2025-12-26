@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>My Web Page</title>
+  </head>
+  <body>
+    <!-- Form -->
+    <form>
+      <!-- Input -->
+      First Name: <input type="text" name="fname" required /> <br /><br />
+      Last Name: <input type="text" name="lname" required />
+
+      <br /><br />
+
+      <!-- Radio Button -->
+      <b>Choose your sem:</b>
+      <label for="3rd">3rd</label>
+      <input type="radio" name="sem" id="3rd" value="3rd" />
+      <label for="5th">5th</label>
+      <input type="radio" name="sem" id="5th" value="5th" />
+
+      <br /><br />
+
+      <!-- Checkbox -->
+      <b>Subject:</b>
+      WT <input type="checkbox" name="subjects" value="WT" /> WT
+      <input type="checkbox" name="subjects" value="WT" /> WT
+      <input type="checkbox" name="subjects" value="WT" />
+
+      <br /><br />
+
+      <!-- Dropdown -->
+      Subject:
+      <select name="subjects">
+        <option disabled selected>--Select--</option>
+        <option value="WT">WT</option>
+        <option value="WT">WT</option>
+        <option value="WT">WT</option>
+      </select>
+
+      Subject:
+      <select name="subjects" multiple>
+        <option disabled selected>--Select--</option>
+        <option value="WT">WT</option>
+        <option value="WT">WT</option>
+        <option value="WT">WT</option>
+      </select>
+
+      <br /><br />
+
+      <!-- Email -->
+      Email:
+      <input
+        typee="email"
+        name="email"
+        placeholder="example@example.com"
+        required
+      />
+
+      <br /><br />
+
+      <!-- SpinBOX -->
+      SpinBox:
+      <input type="number" min="0" max="5" required />
+
+      <br /><br />
+
+      <!-- Phone Number -->
+      Phone:
+      <input
+        type="tel"
+        pattern="[7-9]{1}[0-9]{9}"
+        placeholder="7812345371"
+        required
+      />
+
+      <br /><br />
+
+      <!-- Text Area -->
+      Address:
+      <textarea
+        name="address"
+        id="address"
+        rows="5"
+        cols="10"
+        required
+      ></textarea>
+
+      <br /><br />
+
+      <!-- Date -->
+      Date:
+      <input type="date" name="date" />
+
+      <br /><br />
+
+      <!-- Color -->
+      Choose:
+      <input type="color" name="color" />
+
+      <br /><br />
+
+      <!-- Range -->
+      Range:
+      <input type="range" name="range" min="0" max="10" step="2" value="0" />
+
+      <br /><br />
+
+      <!-- Button -->
+      <input type="button" value="Click" />
+      <input type="submit" value="Submit" />
+      <input type="reset" value="Reset" />
+    </form>
+  </body>
+</html>
